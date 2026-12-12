@@ -1,3 +1,9 @@
+CHANGES IN VERSION 1.34.1
+-------------------------
+
+    o Removed inst/extdata/mef2c-4kb.vcf, whose source is not documented, and
+      the step of inst/unitTests/igvR-vignette.R that read it.
+
 CHANGES IN VERSION 1.33.3
 -------------------------
 
